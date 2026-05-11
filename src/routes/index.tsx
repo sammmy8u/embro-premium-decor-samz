@@ -1,26 +1,54 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/site/Navbar";
+import { Hero } from "@/components/site/Hero";
+import { About } from "@/components/site/About";
+import { Services } from "@/components/site/Services";
+import { WhyUs } from "@/components/site/WhyUs";
+import { Projects } from "@/components/site/Projects";
+import { PaletteShowcase } from "@/components/site/Palette";
+import { Testimonials } from "@/components/site/Testimonials";
+import { Locations } from "@/components/site/Locations";
+import { Contact } from "@/components/site/Contact";
+import { Footer } from "@/components/site/Footer";
+import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import { Toaster } from "@/components/ui/sonner";
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Embro Paint & Decor — Premium Paints, Coatings & Decoration in Nigeria" },
+      { name: "description", content: "Embro Paint & Decor: premium Nigerian paint manufacturer and decorator. Residential, commercial, industrial and marine painting across Asaba, Edo and Lagos." },
+      { property: "og:title", content: "Embro Paint & Decor — Premium Paints & Coatings in Nigeria" },
+      { property: "og:description", content: "Luxury interiors, exterior facades, marine coatings and industrial finishing — engineered to international standards." },
+      { property: "og:type", content: "website" },
+    ],
+    links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@300;400;500;600;700&display=swap" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
+function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="bg-background">
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Services />
+        <WhyUs />
+        <Projects />
+        <PaletteShowcase />
+        <Testimonials />
+        <Locations />
+        <Contact />
+      </main>
+      <Footer />
+      <WhatsAppButton />
+      <Toaster position="top-center" richColors />
     </div>
   );
-}
-
-function Index() {
-  return <PlaceholderIndex />;
 }
