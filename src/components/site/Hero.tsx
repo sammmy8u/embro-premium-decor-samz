@@ -19,7 +19,7 @@ export function Hero() {
         <div className="max-w-3xl text-primary-foreground">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-xs uppercase tracking-[0.25em] mb-6 animate-fade-up">
             <span className="size-1.5 rounded-full bg-gold" />
-            Nigeria&apos;s Premium Paint &amp; Coating House
+            Global Premium Paint &amp; Coating House
           </div>
 
           <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl font-medium leading-[1.05] text-balance animate-fade-up">
@@ -29,9 +29,9 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 text-lg sm:text-xl text-primary-foreground/85 max-w-xl text-balance animate-fade-up" style={{ animationDelay: "120ms" }}>
-            From luxury interiors in Asaba to industrial coatings across Nigeria —
-            Embro Paint &amp; Decor manufactures and applies world-class finishes
-            built for the African climate.
+            From luxury interiors in Asaba to industrial coatings across Nigeria,
+            Africa and the world — Embro Paint &amp; Decor manufactures and applies
+            world-class finishes built for every climate.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "240ms" }}>
@@ -67,9 +67,9 @@ export function Hero() {
       <div className="absolute bottom-6 right-6 hidden lg:block animate-float">
         <div className="glass rounded-2xl p-4 max-w-xs text-primary-foreground">
           <div className="text-xs uppercase tracking-widest text-gold">Trusted across</div>
-          <div className="font-display text-xl mt-1">Delta · Edo · Lagos</div>
+          <div className="font-display text-xl mt-1">Nigeria · Africa · Worldwide</div>
           <div className="text-xs text-primary-foreground/70 mt-1">
-            Three offices. Nationwide delivery. One standard — premium.
+            Three offices. Global delivery. One standard — premium.
           </div>
         </div>
       </div>

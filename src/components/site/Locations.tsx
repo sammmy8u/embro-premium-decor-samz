@@ -13,7 +13,7 @@ export function Locations() {
         <div className="max-w-2xl">
           <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold">Where to find us</div>
           <h2 className="mt-3 font-display text-4xl sm:text-5xl text-primary text-balance">
-            Three offices. Nationwide reach.
+            Three offices. Global reach.
           </h2>
         </div>
 

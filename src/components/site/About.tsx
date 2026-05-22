@@ -65,14 +65,14 @@ export function About() {
         <div>
           <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold">About Embro</div>
           <h2 className="mt-3 font-display text-4xl sm:text-5xl text-primary text-balance">
-            A Nigerian house of color, engineered to a global standard.
+            A global house of color, rooted in Nigeria.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg leading-relaxed">
             Born in Asaba and built for the world, Embro Paint &amp; Decor blends
             local craftsmanship with international manufacturing science.
             We formulate, produce and apply premium paints and protective
             coatings for residences, commercial towers, industrial plants
-            and marine vessels across Nigeria.
+            and marine vessels across Nigeria, Africa and beyond.
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
             Every drum that leaves our factory and every wall we finish carries
@@ -83,7 +83,7 @@ export function About() {
           <div className="mt-10 grid grid-cols-3 gap-6 border-t pt-8">
             <Counter end={1200} suffix="+" label="Projects delivered" />
             <Counter end={15} suffix="+" label="Years experience" />
-            <Counter end={3} label="State offices" />
+            <Counter end={3} suffix="+" label="Global offices" />
           </div>
         </div>
       </div>

@@ -16,10 +16,10 @@ import { Toaster } from "@/components/ui/sonner";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Embro Paint & Decor — Premium Paints, Coatings & Decoration in Nigeria" },
-      { name: "description", content: "Embro Paint & Decor: premium Nigerian paint manufacturer and decorator. Residential, commercial, industrial and marine painting across Asaba, Edo and Lagos." },
-      { property: "og:title", content: "Embro Paint & Decor — Premium Paints & Coatings in Nigeria" },
-      { property: "og:description", content: "Luxury interiors, exterior facades, marine coatings and industrial finishing — engineered to international standards." },
+      { title: "Embro Paint & Decor — Premium Paints, Coatings & Decoration Worldwide" },
+      { name: "description", content: "Embro Paint & Decor: premium paint manufacturer and decorator with Nigerian roots. Residential, commercial, industrial and marine painting across Nigeria, Africa and the world." },
+      { property: "og:title", content: "Embro Paint & Decor — Premium Paints & Coatings Worldwide" },
+      { property: "og:description", content: "Luxury interiors, exterior facades, marine coatings and industrial finishing — engineered to international standards and delivered across Africa and beyond." },
       { property: "og:type", content: "website" },
     ],
     links: [

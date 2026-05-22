@@ -27,7 +27,7 @@ export function Projects() {
           </div>
           <p className="text-muted-foreground max-w-md">
             A glimpse into the homes, hotels, ships and industrial sites we&apos;ve
-            transformed across Nigeria.
+            transformed across Nigeria, Africa and the world.
           </p>
         </div>
 

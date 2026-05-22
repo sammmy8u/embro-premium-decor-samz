@@ -2,13 +2,13 @@ import { Brush, Building2, Sparkles, Briefcase, Anchor, Factory, Package, Truck,
 
 const services = [
   { icon: Brush, title: "Interior Painting", desc: "Smooth, washable, premium-finish walls and ceilings for homes and offices." },
-  { icon: Building2, title: "Exterior Painting", desc: "Weather-resistant facades engineered for Nigeria's tropical climate." },
+  { icon: Building2, title: "Exterior Painting", desc: "Weather-resistant facades engineered for tropical and subtropical climates worldwide." },
   { icon: Sparkles, title: "Decorative Finishes", desc: "Polished plaster, metallic, suede and texture finishes for luxury interiors." },
   { icon: Briefcase, title: "Commercial Projects", desc: "Hotels, malls, offices and hospitals delivered on schedule, at scale." },
   { icon: Anchor, title: "Marine Painting", desc: "Anti-corrosive marine coatings for vessels, jetties and offshore assets." },
   { icon: Factory, title: "Industrial Coatings", desc: "Heavy-duty epoxy, polyurethane and fire-retardant industrial systems." },
   { icon: Package, title: "Paint Manufacturing", desc: "In-house production using globally sourced resins and pigments." },
-  { icon: Truck, title: "Supply & Distribution", desc: "Bulk supply to contractors, retailers and corporate clients nationwide." },
+  { icon: Truck, title: "Supply & Distribution", desc: "Bulk supply to contractors, retailers and corporate clients across Nigeria and Africa." },
   { icon: Palette, title: "Color Consultation", desc: "Bespoke color schemes from our in-house designers and color scientists." },
   { icon: Wrench, title: "Renovation Touch-ups", desc: "Repaint and refresh services for homes, offices and commercial spaces." },
 ];
