@@ -11,9 +11,9 @@ export function Footer() {
               <div className="font-display text-2xl">Embro Paint &amp; Decor</div>
             </div>
             <p className="mt-4 text-primary-foreground/70 max-w-md leading-relaxed">
-              A premium Nigerian paint manufacturer and decorator delivering
-              residential, commercial, industrial and marine coatings to
-              international standards.
+              A premium paint manufacturer and decorator with Nigerian roots,
+              delivering residential, commercial, industrial and marine coatings
+              to international standards across Africa and the world.
             </p>
             <div className="mt-6 flex gap-3">
               {[Facebook, Instagram, Linkedin, Twitter].map((Icon, i) => (
@@ -54,7 +54,7 @@ export function Footer() {
 
         <div className="mt-14 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-primary-foreground/60">
           <div>© {new Date().getFullYear()} Embro Paint &amp; Decor. All rights reserved.</div>
-          <div>Crafted with precision in Asaba, Nigeria.</div>
+          <div>Based in Asaba, Nigeria — delivering worldwide.</div>
         </div>
       </div>
     </footer>

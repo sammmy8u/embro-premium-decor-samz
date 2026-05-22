@@ -16,7 +16,7 @@ export function PaletteShowcase() {
         <div className="flex items-end justify-between flex-wrap gap-4 mb-10">
           <div>
             <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold">Signature palette</div>
-            <h3 className="mt-2 font-display text-3xl sm:text-4xl text-primary">A spectrum built for Nigerian taste.</h3>
+            <h3 className="mt-2 font-display text-3xl sm:text-4xl text-primary">A spectrum built for the world, perfected in Nigeria.</h3>
           </div>
           <p className="text-muted-foreground max-w-sm text-sm">
             Custom-mixable across our entire emulsion, gloss, and industrial range.

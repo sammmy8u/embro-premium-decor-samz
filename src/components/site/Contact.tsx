@@ -58,7 +58,7 @@ export function Contact() {
               </div>
               <div>
                 <div className="font-medium text-primary">Email</div>
-                <a href="mailto:hello@embropaint.ng" className="text-sm text-muted-foreground hover:text-primary">hello@embropaint.ng</a>
+                <a href="mailto:Oghenekumeokukeren@gmail.com" className="text-sm text-muted-foreground hover:text-primary">Oghenekumeokukeren@gmail.com</a>
               </div>
             </div>
           </div>
