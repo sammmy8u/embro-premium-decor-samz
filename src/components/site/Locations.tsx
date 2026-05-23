@@ -11,7 +11,9 @@ export function Locations() {
     <section id="locations" className="py-24 sm:py-32 bg-muted/40">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="max-w-2xl">
-          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold">Where to find us</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold flex items-center gap-2">
+            <span className="w-8 h-0.5 bg-ember" /> Where to find us
+          </div>
           <h2 className="mt-3 font-display text-4xl sm:text-5xl text-primary text-balance">
             Three offices. Global reach.
           </h2>

@@ -23,7 +23,9 @@ export function Contact() {
     <section id="contact" className="py-24 sm:py-32 bg-background">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 grid lg:grid-cols-2 gap-12">
         <div>
-          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold">Get in touch</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold flex items-center gap-2">
+            <span className="w-8 h-0.5 bg-ember" /> Get in touch
+          </div>
           <h2 className="mt-3 font-display text-4xl sm:text-5xl text-primary text-balance">
             Let&apos;s color your next project.
           </h2>
@@ -53,12 +55,12 @@ export function Contact() {
               </div>
             </div>
             <div className="flex gap-4">
-              <div className="size-11 rounded-xl bg-primary grid place-items-center text-primary-foreground shrink-0">
+              <div className="size-11 rounded-xl bg-gradient-ember grid place-items-center text-ember-foreground shrink-2">
                 <Mail className="size-5" />
               </div>
               <div>
                 <div className="font-medium text-primary">Email</div>
-                <a href="mailto:Oghenekumeokukeren@gmail.com" className="text-sm text-muted-foreground hover:text-primary">Oghenekumeokukeren@gmail.com</a>
+                <a href="mailto:Oghenekumeokukeren@gmail.com" className="text-sm text-muted-foreground hover:text-ember">Oghenekumeokukeren@gmail.com</a>
               </div>
             </div>
           </div>

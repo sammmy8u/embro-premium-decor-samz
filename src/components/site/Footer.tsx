@@ -7,7 +7,7 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2">
-              <div className="size-10 rounded-lg bg-gradient-gold grid place-items-center font-display text-primary font-bold">E</div>
+              <div className="size-10 rounded-lg bg-gradient-ember grid place-items-center font-display text-ember-foreground font-bold shadow-elegant">E</div>
               <div className="font-display text-2xl">Embro Paint &amp; Decor</div>
             </div>
             <p className="mt-4 text-primary-foreground/70 max-w-md leading-relaxed">
@@ -20,7 +20,7 @@ export function Footer() {
                 <a
                   key={i}
                   href="#"
-                  className="size-10 rounded-full glass grid place-items-center hover:bg-gold hover:text-primary transition-colors"
+                  className="size-10 rounded-full glass grid place-items-center hover:bg-ember hover:text-ember-foreground transition-colors"
                   aria-label="Social link"
                 >
                   <Icon className="size-4" />
@@ -30,24 +30,24 @@ export function Footer() {
           </div>
 
           <div>
-            <div className="font-display text-lg text-gold">Quick links</div>
+            <div className="font-display text-lg text-ember">Quick links</div>
             <ul className="mt-4 space-y-2 text-sm">
               {["About", "Services", "Projects", "Why Us", "Contact"].map((l) => (
                 <li key={l}>
-                  <a href={`#${l.toLowerCase().replace(" ", "")}`} className="text-primary-foreground/70 hover:text-gold transition-colors">{l}</a>
+                  <a href={`#${l.toLowerCase().replace(" ", "")}`} className="text-primary-foreground/70 hover:text-ember transition-colors">{l}</a>
                 </li>
               ))}
             </ul>
           </div>
 
           <div>
-            <div className="font-display text-lg text-gold">Reach us</div>
+            <div className="font-display text-lg text-ember">Reach us</div>
             <ul className="mt-4 space-y-2 text-sm text-primary-foreground/70">
               <li>HQ: Asaba, Delta State</li>
               <li>Offices: Edo &amp; Lagos</li>
-              <li><a href="tel:08051190881" className="hover:text-gold">0805 119 0881</a></li>
-              <li><a href="tel:07010600063" className="hover:text-gold">0701 060 0063</a></li>
-              <li className="pt-2 border-t border-white/10 mt-3">Mon – Sat · 8:00 – 18:00</li>
+              <li><a href="tel:08051190881" className="hover:text-ember">0805 119 0881</a></li>
+              <li><a href="tel:07010600063" className="hover:text-ember">0701 060 0063</a></li>
+              <li className="pt-2 border-t border-ember/30 mt-3">Mon – Sat · 8:00 – 18:00</li>
             </ul>
           </div>
         </div>

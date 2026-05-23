@@ -1,6 +1,6 @@
 import heroImg from "@/assets/hero-building.jpg";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Play, ShieldCheck, Award, Factory } from "lucide-react";
+import { ArrowRight, Play, ShieldCheck, Award, Factory, Globe } from "lucide-react";
 
 export function Hero() {
   return (
@@ -17,15 +17,15 @@ export function Hero() {
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 pb-20 pt-32 md:pt-40 md:pb-28 w-full">
         <div className="max-w-3xl text-primary-foreground">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-xs uppercase tracking-[0.25em] mb-6 animate-fade-up">
-            <span className="size-1.5 rounded-full bg-gold" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-xs uppercase tracking-[0.25em] mb-6 animate-fade-up border border-ember/30">
+            <span className="size-2 rounded-full bg-ember animate-pulse" />
             Global Premium Paint &amp; Coating House
           </div>
 
           <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl font-medium leading-[1.05] text-balance animate-fade-up">
-            Color that <span className="text-gold italic">endures.</span>
+            Color that <span className="text-ember italic">endures.</span>
             <br />
-            Finishes that <span className="text-gold italic">define.</span>
+            Finishes that <span className="text-ember italic">define.</span>
           </h1>
 
           <p className="mt-6 text-lg sm:text-xl text-primary-foreground/85 max-w-xl text-balance animate-fade-up" style={{ animationDelay: "120ms" }}>
@@ -65,8 +65,10 @@ export function Hero() {
       </div>
 
       <div className="absolute bottom-6 right-6 hidden lg:block animate-float">
-        <div className="glass rounded-2xl p-4 max-w-xs text-primary-foreground">
-          <div className="text-xs uppercase tracking-widest text-gold">Trusted across</div>
+        <div className="glass rounded-2xl p-4 max-w-xs text-primary-foreground border-l-4 border-ember">
+          <div className="text-xs uppercase tracking-widest text-ember font-semibold flex items-center gap-2">
+            <Globe className="size-3.5" /> Trusted across
+          </div>
           <div className="font-display text-xl mt-1">Nigeria · Africa · Worldwide</div>
           <div className="text-xs text-primary-foreground/70 mt-1">
             Three offices. Global delivery. One standard — premium.
