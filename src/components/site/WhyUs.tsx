@@ -24,7 +24,9 @@ export function WhyUs() {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 grid lg:grid-cols-2 gap-14 items-start">
         <div>
-          <div className="text-xs uppercase tracking-[0.3em] text-gold font-semibold">Why Embro</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold flex items-center gap-2">
+            <span className="w-8 h-0.5 bg-ember" /> Why Embro
+          </div>
           <h2 className="mt-3 font-display text-4xl sm:text-5xl text-balance">
             Ten reasons clients keep coming back.
           </h2>
@@ -33,8 +35,8 @@ export function WhyUs() {
             is engineered, applied and inspected against a single benchmark:
             world-class.
           </p>
-          <div className="mt-10 inline-flex items-center gap-3 glass rounded-2xl px-5 py-4">
-            <div className="font-display text-3xl text-gold">99%</div>
+          <div className="mt-10 inline-flex items-center gap-3 glass rounded-2xl px-5 py-4 border-l-4 border-ember">
+            <div className="font-display text-3xl text-ember">99%</div>
             <div className="text-sm text-primary-foreground/80 leading-tight">
               Client satisfaction across<br />residential &amp; corporate projects
             </div>
@@ -43,8 +45,8 @@ export function WhyUs() {
 
         <ul className="grid sm:grid-cols-2 gap-4">
           {points.map((p) => (
-            <li key={p} className="flex gap-3 items-start glass rounded-xl p-4">
-              <CheckCircle2 className="size-5 text-gold shrink-0 mt-0.5" />
+            <li key={p} className="flex gap-3 items-start glass rounded-xl p-4 hover:border-ember/40 border border-transparent transition-colors">
+              <CheckCircle2 className="size-5 text-ember shrink-0 mt-0.5" />
               <span className="text-sm text-primary-foreground/90 leading-relaxed">{p}</span>
             </li>
           ))}
