@@ -63,7 +63,9 @@ export function About() {
         </div>
 
         <div>
-          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold">About Embro</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold flex items-center gap-2">
+            <span className="w-8 h-0.5 bg-ember" /> About Embro
+          </div>
           <h2 className="mt-3 font-display text-4xl sm:text-5xl text-primary text-balance">
             A global house of color, rooted in Nigeria.
           </h2>
@@ -80,7 +82,7 @@ export function About() {
             and a service experience built on trust.
           </p>
 
-          <div className="mt-10 grid grid-cols-3 gap-6 border-t pt-8">
+          <div className="mt-10 grid grid-cols-3 gap-6 border-t border-ember/30 pt-8">
             <Counter end={1200} suffix="+" label="Projects delivered" />
             <Counter end={15} suffix="+" label="Years experience" />
             <Counter end={3} suffix="+" label="Global offices" />

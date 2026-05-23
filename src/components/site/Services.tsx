@@ -18,7 +18,9 @@ export function Services() {
     <section id="services" className="relative py-24 sm:py-32 bg-muted/40">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="max-w-2xl">
-          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold">What we do</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-ember font-semibold flex items-center gap-2">
+            <span className="w-8 h-0.5 bg-ember" /> What we do
+          </div>
           <h2 className="mt-3 font-display text-4xl sm:text-5xl text-primary text-balance">
             One company. Every coating challenge.
           </h2>
@@ -35,8 +37,8 @@ export function Services() {
               className="group relative bg-card rounded-2xl p-6 border border-border hover-lift overflow-hidden"
               style={{ animationDelay: `${i * 40}ms` }}
             >
-              <div className="absolute -top-12 -right-12 size-32 rounded-full bg-gradient-gold opacity-0 group-hover:opacity-20 transition-opacity duration-500" />
-              <div className="size-12 rounded-xl bg-primary/5 grid place-items-center text-primary group-hover:bg-gradient-ember group-hover:text-ember-foreground transition-colors">
+              <div className="absolute -top-12 -right-12 size-32 rounded-full bg-gradient-ember opacity-0 group-hover:opacity-20 transition-opacity duration-500" />
+              <div className="size-12 rounded-xl bg-gradient-ember grid place-items-center text-ember-foreground shadow-elegant">
                 <s.icon className="size-5" />
               </div>
               <h3 className="mt-5 font-display text-xl text-primary">{s.title}</h3>

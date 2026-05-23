@@ -37,7 +37,7 @@ export function Navbar() {
       >
         <div className="flex items-center justify-between h-14">
           <a href="#top" className="flex items-center gap-2 group">
-            <div className="size-9 rounded-lg bg-gradient-gold grid place-items-center font-display text-primary font-bold shadow-gold">
+            <div className="size-9 rounded-lg bg-gradient-ember grid place-items-center font-display text-ember-foreground font-bold shadow-elegant">
               E
             </div>
             <div className="leading-tight">
