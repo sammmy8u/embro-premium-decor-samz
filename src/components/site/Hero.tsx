@@ -17,8 +17,8 @@ export function Hero() {
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 pb-20 pt-32 md:pt-40 md:pb-28 w-full">
         <div className="max-w-3xl text-primary-foreground">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-xs uppercase tracking-[0.25em] mb-6 animate-fade-up">
-            <span className="size-1.5 rounded-full bg-gold" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-xs uppercase tracking-[0.25em] mb-6 animate-fade-up border border-ember/30">
+            <span className="size-2 rounded-full bg-ember animate-pulse" />
             Global Premium Paint &amp; Coating House
           </div>
 
