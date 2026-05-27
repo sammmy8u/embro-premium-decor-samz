@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 
-const EMAIL = "Oghenekumeokukeren@gmail.com";
+const EMAIL = "ugochukwugasiokwu@gmail.com";
 
 const services = [
   "Residential Painting",
@@ -123,7 +123,6 @@ export function Booking() {
             </div>
             <div>
               <h3 className="font-display text-2xl text-primary">Booking details</h3>
-              <p className="text-sm text-muted-foreground">We'll send the request to {EMAIL}.</p>
             </div>
           </div>
 
