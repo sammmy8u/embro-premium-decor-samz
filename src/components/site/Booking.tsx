@@ -22,49 +22,38 @@ const services = [
 export function Booking() {
   const [loading, setLoading] = useState(false);
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
     const form = e.target as HTMLFormElement;
     const fd = new FormData(form);
 
-    const name = String(fd.get("name") || "").trim();
-    const phone = String(fd.get("phone") || "").trim();
-    const email = String(fd.get("email") || "").trim();
     const service = String(fd.get("service") || "").trim();
     const date = String(fd.get("date") || "").trim();
     const time = String(fd.get("time") || "").trim();
-    const location = String(fd.get("location") || "").trim();
-    const notes = String(fd.get("notes") || "").trim();
 
-    const subject = `Appointment Booking — ${service} on ${date} at ${time}`;
-    const body = [
-      `Hello Embro Paint & Decor team,`,
-      ``,
-      `I would like to book an appointment for the following:`,
-      ``,
-      `Name:      ${name}`,
-      `Phone:     ${phone}`,
-      `Email:     ${email}`,
-      `Service:   ${service}`,
-      `Date:      ${date}`,
-      `Time:      ${time}`,
-      `Location:  ${location}`,
-      ``,
-      `Additional notes:`,
-      notes || "—",
-      ``,
-      `Thank you.`,
-    ].join("\n");
+    // FormSubmit AJAX endpoint — delivers the form data straight to EMAIL.
+    // First-ever submission to a new address triggers a one-time confirmation
+    // email from FormSubmit to ugochukwugasiokwu@gmail.com — click the link
+    // inside it once to activate delivery for all future bookings.
+    fd.append("_subject", `Appointment Booking — ${service} on ${date} at ${time}`);
+    fd.append("_template", "table");
+    fd.append("_captcha", "false");
 
-    const mailto = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    window.location.href = mailto;
-
-    setTimeout(() => {
-      toast.success("Opening your email app to confirm the booking…");
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: fd,
+      });
+      if (!res.ok) throw new Error("Network response was not ok");
+      toast.success("Booking sent! We'll confirm within 24 hours.");
       form.reset();
+    } catch (err) {
+      toast.error("Could not send booking. Please call us or try again.");
+    } finally {
       setLoading(false);
-    }, 600);
+    }
   };
 
   // Min date = today
