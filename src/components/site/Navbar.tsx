@@ -72,7 +72,7 @@ export function Navbar() {
               0805 119 0881
             </a>
             <Button asChild variant="default" size="sm" className="rounded-full bg-gradient-ember border-0 hover:opacity-90 text-ember-foreground">
-              <a href="#contact">Get Quote</a>
+              <a href="#booking">Book Now</a>
             </Button>
           </div>
 
