@@ -76,7 +76,7 @@ export function Contact() {
         </div>
 
         <form onSubmit={onSubmit} className="bg-card border rounded-3xl p-8 sm:p-10 shadow-elegant">
-          <h3 className="font-display text-2xl text-primary">Request a free quote</h3>
+          <h3 className="font-display text-2xl text-primary">Get in Touch</h3>
           <p className="text-sm text-muted-foreground mt-1">All fields below are required.</p>
 
           <div className="grid sm:grid-cols-2 gap-4 mt-6">

@@ -36,8 +36,8 @@ export function Hero() {
 
           <div className="mt-10 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "240ms" }}>
             <Button asChild size="lg" className="rounded-full bg-gradient-ember border-0 text-ember-foreground hover:opacity-90 px-7 h-12 text-base shadow-elegant">
-              <a href="#contact">
-                Get a Free Quote <ArrowRight className="ml-1 size-4" />
+              <a href="#booking">
+                Book Appointment <ArrowRight className="ml-1 size-4" />
               </a>
             </Button>
             <Button asChild size="lg" variant="outline" className="rounded-full bg-white/10 border-white/30 text-white hover:bg-white hover:text-primary px-7 h-12 text-base backdrop-blur">
