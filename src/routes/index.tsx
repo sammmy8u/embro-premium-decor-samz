@@ -9,6 +9,7 @@ import { PaletteShowcase } from "@/components/site/Palette";
 import { Testimonials } from "@/components/site/Testimonials";
 import { Locations } from "@/components/site/Locations";
 import { Contact } from "@/components/site/Contact";
+import { Booking } from "@/components/site/Booking";
 import { Footer } from "@/components/site/Footer";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Toaster } from "@/components/ui/sonner";
@@ -44,6 +45,7 @@ function Index() {
         <PaletteShowcase />
         <Testimonials />
         <Locations />
+        <Booking />
         <Contact />
       </main>
       <Footer />
