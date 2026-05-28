@@ -9,6 +9,7 @@ import {
 } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
+import logoMark from "@/assets/logo-mark.png";
 
 function NotFoundComponent() {
   return (
