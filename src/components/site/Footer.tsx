@@ -1,4 +1,5 @@
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
+import logoMark from "@/assets/logo-mark.png";
 
 export function Footer() {
   return (
@@ -7,7 +8,13 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2">
-              <div className="size-10 rounded-lg bg-gradient-ember grid place-items-center font-display text-ember-foreground font-bold shadow-elegant">E</div>
+              <img
+                src={logoMark}
+                alt="Embro Paint & Decor logo"
+                width={40}
+                height={40}
+                className="size-10 rounded-lg object-cover shadow-elegant"
+              />
               <div className="font-display text-2xl">Embro Paint &amp; Decor</div>
             </div>
             <p className="mt-4 text-primary-foreground/70 max-w-md leading-relaxed">
