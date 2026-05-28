@@ -39,9 +39,13 @@ export function Navbar() {
       >
         <div className="flex items-center justify-between h-14">
           <a href="#top" className="flex items-center gap-2 group">
-            <div className="size-9 rounded-lg bg-gradient-ember grid place-items-center font-display text-ember-foreground font-bold shadow-elegant">
-              E
-            </div>
+            <img
+              src={logoMark}
+              alt="Embro Paint & Decor logo"
+              width={36}
+              height={36}
+              className="size-9 rounded-lg object-cover shadow-elegant"
+            />
             <div className="leading-tight">
               <div className="font-display text-base sm:text-lg font-semibold text-primary">
                 Embro
