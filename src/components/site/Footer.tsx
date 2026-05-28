@@ -1,4 +1,5 @@
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
+import logoMark from "@/assets/logo-mark.png";
 
 export function Footer() {
   return (
