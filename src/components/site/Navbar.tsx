@@ -42,9 +42,9 @@ export function Navbar() {
             <img
               src={logoMark}
               alt="Embro Paint & Decor logo"
-              width={36}
-              height={36}
-              className="size-9 rounded-lg object-cover shadow-elegant"
+              width={40}
+              height={40}
+              className="size-10 object-contain drop-shadow-[0_2px_6px_rgba(200,140,40,0.35)]"
             />
             <div className="leading-tight">
               <div className="font-display text-base sm:text-lg font-semibold text-primary">
