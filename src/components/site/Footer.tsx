@@ -11,9 +11,9 @@ export function Footer() {
               <img
                 src={logoMark}
                 alt="Embro Paint & Decor logo"
-                width={40}
-                height={40}
-                className="size-10 rounded-lg object-cover shadow-elegant"
+                width={48}
+                height={48}
+                className="size-12 object-contain drop-shadow-[0_2px_8px_rgba(232,184,74,0.4)]"
               />
               <div className="font-display text-2xl">Embro Paint &amp; Decor</div>
             </div>
