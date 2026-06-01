@@ -52,7 +52,6 @@ export function Footer() {
             <ul className="mt-4 space-y-2 text-sm text-primary-foreground/70">
               <li>HQ: Asaba, Delta State</li>
               <li>Offices: Edo &amp; Lagos</li>
-              <li><a href="tel:08051190881" className="hover:text-ember">0805 119 0881</a></li>
               <li><a href="tel:07010600063" className="hover:text-ember">0701 060 0063</a></li>
               <li className="pt-2 border-t border-ember/30 mt-3">Mon – Sat · 8:00 – 18:00</li>
             </ul>
