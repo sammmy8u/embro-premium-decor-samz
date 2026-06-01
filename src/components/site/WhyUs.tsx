@@ -16,11 +16,17 @@ const points = [
 
 export function WhyUs() {
   return (
-    <section id="why" className="relative py-24 sm:py-32 bg-primary text-primary-foreground overflow-hidden">
+    <section
+      id="why"
+      className="relative py-24 sm:py-32 bg-primary text-primary-foreground overflow-hidden"
+    >
       <div className="absolute inset-0 opacity-20 pointer-events-none" aria-hidden="true">
         <img src={marineImg} alt="" className="w-full h-full object-cover" loading="lazy" />
       </div>
-      <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/95 to-primary/70 pointer-events-none" aria-hidden="true" />
+      <div
+        className="absolute inset-0 bg-gradient-to-r from-primary via-primary/95 to-primary/70 pointer-events-none"
+        aria-hidden="true"
+      />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 grid lg:grid-cols-2 gap-14 items-start">
         <div>
@@ -31,21 +37,25 @@ export function WhyUs() {
             Ten reasons clients keep coming back.
           </h2>
           <p className="mt-5 text-primary-foreground/80 text-lg leading-relaxed">
-            We don&apos;t just paint surfaces — we protect investments. Every project
-            is engineered, applied and inspected against a single benchmark:
-            world-class.
+            We don&apos;t just paint surfaces — we protect investments. Every project is engineered,
+            applied and inspected against a single benchmark: world-class.
           </p>
           <div className="mt-10 inline-flex items-center gap-3 rounded-2xl bg-primary-foreground/[0.08] px-5 py-4 border border-primary-foreground/15 border-l-4 border-l-ember shadow-card">
             <div className="font-display text-3xl text-ember">99%</div>
             <div className="text-sm text-primary-foreground/80 leading-tight">
-              Client satisfaction across<br />residential &amp; corporate projects
+              Client satisfaction across
+              <br />
+              residential &amp; corporate projects
             </div>
           </div>
         </div>
 
         <ul className="grid sm:grid-cols-2 gap-4">
           {points.map((p) => (
-            <li key={p} className="flex min-h-20 gap-3 items-start rounded-xl bg-primary-foreground/[0.08] border border-primary-foreground/15 p-4 shadow-card transition-colors hover:border-ember/60 hover:bg-primary-foreground/[0.12]">
+            <li
+              key={p}
+              className="flex min-h-20 gap-3 items-start rounded-xl bg-primary-foreground/[0.08] border border-primary-foreground/15 p-4 shadow-card transition-colors hover:border-ember/60 hover:bg-primary-foreground/[0.12]"
+            >
               <CheckCircle2 className="size-5 text-ember shrink-0 mt-0.5" />
               <span className="text-sm text-primary-foreground/90 leading-relaxed">{p}</span>
             </li>
