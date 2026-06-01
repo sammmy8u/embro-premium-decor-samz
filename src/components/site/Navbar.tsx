@@ -70,11 +70,11 @@ export function Navbar() {
 
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="tel:08051190881"
+              href="tel:07010600063"
               className="flex items-center gap-2 text-sm font-medium text-primary"
             >
               <Phone className="size-4 text-ember" />
-              0805 119 0881
+              0701 060 0063
             </a>
             <Button asChild variant="default" size="sm" className="rounded-full bg-gradient-ember border-0 hover:opacity-90 text-ember-foreground">
               <a href="#booking">Book Now</a>

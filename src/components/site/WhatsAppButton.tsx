@@ -3,7 +3,7 @@ import { MessageCircle } from "lucide-react";
 export function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/2348051190881"
+      href="https://wa.me/2347010600063"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Embro Paint and Decor on WhatsApp"
