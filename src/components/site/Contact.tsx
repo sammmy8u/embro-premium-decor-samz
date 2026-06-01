@@ -50,7 +50,6 @@ export function Contact() {
               </div>
               <div>
                 <div className="font-medium text-primary">Call us directly</div>
-                <a href="tel:08051190881" className="block text-sm text-muted-foreground hover:text-primary">0805 119 0881</a>
                 <a href="tel:07010600063" className="block text-sm text-muted-foreground hover:text-primary">0701 060 0063</a>
               </div>
             </div>
