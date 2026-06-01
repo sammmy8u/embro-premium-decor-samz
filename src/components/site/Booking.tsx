@@ -22,38 +22,40 @@ const services = [
 export function Booking() {
   const [loading, setLoading] = useState(false);
 
-  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
     const form = e.target as HTMLFormElement;
     const fd = new FormData(form);
 
+    const name = String(fd.get("name") || "").trim();
+    const phone = String(fd.get("phone") || "").trim();
+    const email = String(fd.get("email") || "").trim();
     const service = String(fd.get("service") || "").trim();
     const date = String(fd.get("date") || "").trim();
     const time = String(fd.get("time") || "").trim();
+    const location = String(fd.get("location") || "").trim();
+    const notes = String(fd.get("notes") || "").trim() || "None";
 
-    // FormSubmit AJAX endpoint — delivers the form data straight to EMAIL.
-    // First-ever submission to a new address triggers a one-time confirmation
-    // email from FormSubmit to ugochukwugasiokwu@gmail.com — click the link
-    // inside it once to activate delivery for all future bookings.
-    fd.append("_subject", `Appointment Booking — ${service} on ${date} at ${time}`);
-    fd.append("_template", "table");
-    fd.append("_captcha", "false");
+    const subject = `Appointment Booking — ${service} on ${date} at ${time}`;
+    const body = [
+      "New booking appointment request",
+      "",
+      `Full name: ${name}`,
+      `Phone: ${phone}`,
+      `Email: ${email}`,
+      `Service required: ${service}`,
+      `Preferred date: ${date}`,
+      `Preferred time: ${time}`,
+      `Project location: ${location}`,
+      "",
+      `Additional notes: ${notes}`,
+    ].join("\n");
 
-    try {
-      const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
-        method: "POST",
-        headers: { Accept: "application/json" },
-        body: fd,
-      });
-      if (!res.ok) throw new Error("Network response was not ok");
-      toast.success("Booking sent! We'll confirm within 24 hours.");
-      form.reset();
-    } catch (err) {
-      toast.error("Could not send booking. Please call us or try again.");
-    } finally {
-      setLoading(false);
-    }
+    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    toast.success("Your email app is opening with the booking details.");
+    form.reset();
+    setLoading(false);
   };
 
   // Min date = today
@@ -70,8 +72,8 @@ export function Booking() {
             Schedule a site visit or consultation.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
-            Pick a date and time that works for you. Our team will confirm your appointment
-            within 24 hours via email or phone.
+            Pick a date and time that works for you. Our team will confirm your appointment within
+            24 hours via email or phone.
           </p>
 
           <div className="mt-10 space-y-4">
@@ -90,7 +92,9 @@ export function Booking() {
               </div>
               <div>
                 <div className="font-medium text-primary">Flexible scheduling</div>
-                <div className="text-sm text-muted-foreground">Mon–Sat, 8:00 AM – 6:00 PM (WAT).</div>
+                <div className="text-sm text-muted-foreground">
+                  Mon–Sat, 8:00 AM – 6:00 PM (WAT).
+                </div>
               </div>
             </div>
             <div className="flex gap-4 items-start">
@@ -99,13 +103,18 @@ export function Booking() {
               </div>
               <div>
                 <div className="font-medium text-primary">Nationwide & global service</div>
-                <div className="text-sm text-muted-foreground">Available across Nigeria, Africa and worldwide.</div>
+                <div className="text-sm text-muted-foreground">
+                  Available across Nigeria, Africa and worldwide.
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <form onSubmit={onSubmit} className="lg:col-span-3 bg-card border rounded-3xl p-8 sm:p-10 shadow-elegant">
+        <form
+          onSubmit={onSubmit}
+          className="lg:col-span-3 bg-card border rounded-3xl p-8 sm:p-10 shadow-elegant"
+        >
           <div className="flex items-center gap-3">
             <div className="size-10 rounded-xl bg-gradient-ember grid place-items-center text-ember-foreground">
               <User className="size-5" />
@@ -140,9 +149,13 @@ export function Booking() {
               defaultValue=""
               className="flex h-9 w-full rounded-md border border-input bg-transparent px-3 py-1 text-base shadow-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring md:text-sm"
             >
-              <option value="" disabled>Select a service</option>
+              <option value="" disabled>
+                Select a service
+              </option>
               {services.map((s) => (
-                <option key={s} value={s}>{s}</option>
+                <option key={s} value={s}>
+                  {s}
+                </option>
               ))}
             </select>
           </div>
@@ -165,16 +178,27 @@ export function Booking() {
 
           <div className="space-y-2 mt-4">
             <Label htmlFor="bk-notes">Additional notes (optional)</Label>
-            <Textarea id="bk-notes" name="notes" rows={4} placeholder="Tell us about the project size, surface, special requirements..." />
+            <Textarea
+              id="bk-notes"
+              name="notes"
+              rows={4}
+              placeholder="Tell us about the project size, surface, special requirements..."
+            />
           </div>
 
-          <Button type="submit" disabled={loading} size="lg" className="w-full mt-6 bg-gradient-ember border-0 text-ember-foreground hover:opacity-90 rounded-full h-12">
+          <Button
+            type="submit"
+            disabled={loading}
+            size="lg"
+            className="w-full mt-6 bg-gradient-ember border-0 text-ember-foreground hover:opacity-90 rounded-full h-12"
+          >
             <CalendarCheck className="size-4 mr-2" />
-            {loading ? "Preparing booking..." : "Book appointment"}
+            {loading ? "Opening email..." : "Book appointment"}
           </Button>
 
           <p className="text-xs text-muted-foreground text-center mt-4">
-            Submitting opens your email app with the booking details pre-filled and addressed to our team.
+            Submitting opens your email app with the booking details pre-filled and addressed to our
+            team.
           </p>
         </form>
       </div>
