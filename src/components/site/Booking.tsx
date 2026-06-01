@@ -22,40 +22,34 @@ const services = [
 export function Booking() {
   const [loading, setLoading] = useState(false);
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
     const form = e.target as HTMLFormElement;
     const fd = new FormData(form);
 
-    const name = String(fd.get("name") || "").trim();
-    const phone = String(fd.get("phone") || "").trim();
-    const email = String(fd.get("email") || "").trim();
     const service = String(fd.get("service") || "").trim();
     const date = String(fd.get("date") || "").trim();
     const time = String(fd.get("time") || "").trim();
-    const location = String(fd.get("location") || "").trim();
-    const notes = String(fd.get("notes") || "").trim() || "None";
 
-    const subject = `Appointment Booking — ${service} on ${date} at ${time}`;
-    const body = [
-      "New booking appointment request",
-      "",
-      `Full name: ${name}`,
-      `Phone: ${phone}`,
-      `Email: ${email}`,
-      `Service required: ${service}`,
-      `Preferred date: ${date}`,
-      `Preferred time: ${time}`,
-      `Project location: ${location}`,
-      "",
-      `Additional notes: ${notes}`,
-    ].join("\n");
+    fd.append("_subject", `Appointment Booking — ${service} on ${date} at ${time}`);
+    fd.append("_template", "table");
+    fd.append("_captcha", "false");
 
-    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    toast.success("Your email app is opening with the booking details.");
-    form.reset();
-    setLoading(false);
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: fd,
+      });
+      if (!res.ok) throw new Error("Request failed");
+      toast.success("Booking sent! We'll confirm within 24 hours.");
+      form.reset();
+    } catch {
+      toast.error("Couldn't send booking. Please try again or call us.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   // Min date = today
@@ -193,12 +187,11 @@ export function Booking() {
             className="w-full mt-6 bg-gradient-ember border-0 text-ember-foreground hover:opacity-90 rounded-full h-12"
           >
             <CalendarCheck className="size-4 mr-2" />
-            {loading ? "Opening email..." : "Book appointment"}
+            {loading ? "Sending booking..." : "Book appointment"}
           </Button>
 
           <p className="text-xs text-muted-foreground text-center mt-4">
-            Submitting opens your email app with the booking details pre-filled and addressed to our
-            team.
+            Your booking is sent directly to our team. We'll confirm within 24 hours.
           </p>
         </form>
       </div>
