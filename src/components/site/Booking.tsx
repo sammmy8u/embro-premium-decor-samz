@@ -187,12 +187,11 @@ export function Booking() {
             className="w-full mt-6 bg-gradient-ember border-0 text-ember-foreground hover:opacity-90 rounded-full h-12"
           >
             <CalendarCheck className="size-4 mr-2" />
-            {loading ? "Opening email..." : "Book appointment"}
+            {loading ? "Sending booking..." : "Book appointment"}
           </Button>
 
           <p className="text-xs text-muted-foreground text-center mt-4">
-            Submitting opens your email app with the booking details pre-filled and addressed to our
-            team.
+            Your booking is sent directly to our team. We'll confirm within 24 hours.
           </p>
         </form>
       </div>
