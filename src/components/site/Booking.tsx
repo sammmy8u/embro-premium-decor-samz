@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 
-const EMAIL = "ugochukwugasiokwu@gmail.com";
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xykvqedv";
 
 const services = [
   "Residential Painting",
@@ -33,11 +33,9 @@ export function Booking() {
     const time = String(fd.get("time") || "").trim();
 
     fd.append("_subject", `Appointment Booking — ${service} on ${date} at ${time}`);
-    fd.append("_template", "table");
-    fd.append("_captcha", "false");
 
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
+      const res = await fetch(FORMSPREE_ENDPOINT, {
         method: "POST",
         headers: { Accept: "application/json" },
         body: fd,
