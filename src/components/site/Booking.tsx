@@ -25,7 +25,7 @@ export function Booking() {
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
-    const form = e.target as HTMLFormElement;
+    const form = e.currentTarget;
     const fd = new FormData(form);
 
     const service = String(fd.get("service") || "").trim();
@@ -33,6 +33,7 @@ export function Booking() {
     const time = String(fd.get("time") || "").trim();
 
     fd.append("_subject", `Appointment Booking — ${service} on ${date} at ${time}`);
+    fd.set("_replyto", String(fd.get("email") || "").trim());
 
     try {
       const res = await fetch(FORMSPREE_ENDPOINT, {
@@ -40,11 +41,26 @@ export function Booking() {
         headers: { Accept: "application/json" },
         body: fd,
       });
-      if (!res.ok) throw new Error("Request failed");
+      const result: unknown = await res.json().catch(() => null);
+      const responseData =
+        result && typeof result === "object" ? (result as Record<string, unknown>) : null;
+      if (!res.ok || responseData?.ok === false) {
+        const errors = Array.isArray(responseData?.errors)
+          ? responseData.errors
+              .map((item) =>
+                item && typeof item === "object" && "message" in item
+                  ? String(item.message)
+                  : String(item),
+              )
+              .filter(Boolean)
+          : [];
+        throw new Error(errors.join(" ") || "Formspree couldn't accept this booking.");
+      }
       toast.success("Booking sent! We'll confirm within 24 hours.");
       form.reset();
-    } catch {
-      toast.error("Couldn't send booking. Please try again or call us.");
+    } catch (error) {
+      const message = error instanceof Error ? error.message : "Please try again.";
+      toast.error(`Couldn't send booking. ${message}`);
     } finally {
       setLoading(false);
     }
